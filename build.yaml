@@ -1,9 +1,49 @@
 include:
+  # ===== 左手（セントラル）: 色ごとに Bluetooth名 と ファイル名 を変える =====
+  # 名前は16文字以内（ZMK公式の上限）。色を増やすときは、このブロックを丸ごとコピーして
+  # artifact-name と KEYBOARD_NAME の2か所を書き換える。
   - board: nice_nano//zmk
     shield: palmslave_left
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    artifact-name: left_black_pink
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_KEYBOARD_NAME=\"slim_black_pink\"
+  - board: nice_nano//zmk
+    shield: palmslave_left
+    snippet: studio-rpc-usb-uart
+    artifact-name: left_clear
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_KEYBOARD_NAME=\"slim_clear\"
+  - board: nice_nano//zmk
+    shield: palmslave_left
+    snippet: studio-rpc-usb-uart
+    artifact-name: left_blue
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_KEYBOARD_NAME=\"slim_blue\"
+  - board: nice_nano//zmk
+    shield: palmslave_left
+    snippet: studio-rpc-usb-uart
+    artifact-name: left_ivory
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_KEYBOARD_NAME=\"slim_ivory\"
+  - board: nice_nano//zmk
+    shield: palmslave_left
+    snippet: studio-rpc-usb-uart
+    artifact-name: left_green
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_KEYBOARD_NAME=\"slim_green\"
+  - board: nice_nano//zmk
+    shield: palmslave_left
+    snippet: studio-rpc-usb-uart
+    artifact-name: left_black
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_KEYBOARD_NAME=\"slim_black\"
+  - board: nice_nano//zmk
+    shield: palmslave_left
+    snippet: studio-rpc-usb-uart
+    artifact-name: left_pink
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_KEYBOARD_NAME=\"slim_pink\"
+
+  # ===== 右手（全色共通で1つ）=====
   - board: nice_nano//zmk
     shield: palmslave_right
+    artifact-name: right
+
+  # ===== ペアリング情報の初期化用（左右の両方に書く）=====
   - board: nice_nano//zmk
     shield: settings_reset
+    artifact-name: settings_reset
