@@ -35,7 +35,7 @@
 			bindings = <
 	&kp N1    &kp N2          &kp N3          &kp N4   &kp N5       &kp N6    &kp N7 &kp N8 &kp N9   &kp N0
 	&kp GRAVE &kp LG(LS(N3))  &kp LG(LS(N4))  &kp SEMI &kp SQT      &kp PG_UP &none  &kp UP &none    &kp PG_DN
-	&kp ESC   &kp LANG2       &kp LANG1       &kp LC(J) &kp LC(K)   &kp FSLH  &kp LEFT &kp DOWN &kp RIGHT &kp HOME
+	&kp ESC   &kp LANG2       &kp LANG1       &kp LC(J) &kp LC(K)   &kp FSLH  &kp LEFT &kp DOWN &kp RIGHT &kp SQT
 	          &kp LGUI &kp LSHFT &kp TAB &trans                     &mo 3 &kp LCTRL &kp RSHFT &kp TAB
 			>;
 		};
@@ -43,9 +43,9 @@
 		layer_2 {
 			display-name = "Sym/Fn";
 			bindings = <
-	&kp N1 &kp N2 &kp N3 &kp N4 &kp N5      &kp N6    &kp N7 &kp N8   &kp N9 &kp N0
-	&kp F1 &kp F2 &kp F3 &kp F4 &kp F5      &kp PG_UP &none  &kp HOME &none  &kp BSLH
-	&kp F6 &kp F7 &kp F8 &kp F9 &kp F10     &kp PG_DN &none  &kp END  &none  &kp GRAVE
+	&kp RS(N1) &kp RS(N2) &kp RS(N3) &kp RS(N4) &kp RS(N5)      &kp RS(N6)     &kp RS(N7)     &kp RS(N8)     &kp RS(N9)     &kp RS(N0)
+	&kp F1     &kp F2     &kp F3     &kp F4     &kp F5          &kp MINUS      &kp EQUAL      &kp LBKT       &kp RBKT       &kp BSLH
+	&kp F6     &kp F7     &kp F8     &kp F9     &kp F10         &kp RS(MINUS)  &kp RS(EQUAL)  &kp LG(LBKT)   &kp LG(RBKT)   &kp HOME
 	       &kp LGUI &kp LSHFT &kp TAB &mo 3                   &trans &kp LCTRL &kp RSHFT &kp TAB
 			>;
 		};
